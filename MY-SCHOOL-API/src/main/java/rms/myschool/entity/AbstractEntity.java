@@ -14,10 +14,15 @@ import java.time.LocalDateTime;
 public abstract class AbstractEntity {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "ID")
     private Long id;
+    @Column(name = "DATE_ENREGISTREMENT")
     private LocalDateTime dateEnregistrement;
+    @Column(name = "DATE_MODIFICATION")
     private LocalDateTime dateModification;
+    @Column(name = "RESPONSABLE_ENREGISTREMENT")
     private Long responsableEnregistrement;
+    @Column(name = "RESPONSABLE_MODIFICATION")
     private Long responsableModification;
 
     @PrePersist

@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: MY-SCHOOL-API
+
+  datasource:
+    driver-class-name: org.sqlite.JDBC
+    username: sa
+    password:
+    url: jdbc:sqlite:./db/my-school.db
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+
+
+server:
+  port: 8700
+  servlet:
+    context-path: /api
